@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+ugod5010_env
+lianjia_GZ
+ugod5010_env
+guangzhou_poi.geojson
